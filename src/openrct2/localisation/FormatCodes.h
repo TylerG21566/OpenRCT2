@@ -49,6 +49,7 @@ namespace OpenRCT2
         durationLong,
         length,
         height,
+        Height2dp,
         sprite,
         pop16,
         push16,

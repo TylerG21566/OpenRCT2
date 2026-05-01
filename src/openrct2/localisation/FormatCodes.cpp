@@ -49,6 +49,7 @@ namespace OpenRCT2
         { "REALTIME",             FormatToken::durationLong,        },
         { "LENGTH",               FormatToken::length,              },
         { "HEIGHT",               FormatToken::height,              },
+        { "HEIGHT2DP",            FormatToken::Height2dp,           },
         { "SPRITE",               FormatToken::sprite,              },
         { "BLACK",                FormatToken::colourBlack,         },
         { "GREY",                 FormatToken::colourGrey,          },
@@ -109,6 +110,7 @@ namespace OpenRCT2
             case FormatToken::durationLong:
             case FormatToken::length:
             case FormatToken::height:
+            case FormatToken::Height2dp:
             case FormatToken::sprite:
                 return true;
             default:

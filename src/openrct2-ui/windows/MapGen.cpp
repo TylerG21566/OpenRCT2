@@ -756,7 +756,7 @@ namespace OpenRCT2::Ui::Windows
             drawText(
                 rt,
                 windowPos + ScreenCoordsXY{ widgets[WIDX_TREE_ALTITUDE_MIN].left + 1, widgets[WIDX_TREE_ALTITUDE_MIN].top + 1 },
-                STR_RIDE_LENGTH_ENTRY, ft, { textColour });
+                STR_HEIGHT2DP, ft, { textColour });
 
             // Maximum tree altitude, label and value
             const bool isFlatland = _settings.algorithm == MapGenerator::Algorithm::blank;
@@ -771,7 +771,7 @@ namespace OpenRCT2::Ui::Windows
             drawText(
                 rt,
                 windowPos + ScreenCoordsXY{ widgets[WIDX_TREE_ALTITUDE_MAX].left + 1, widgets[WIDX_TREE_ALTITUDE_MAX].top + 1 },
-                STR_RIDE_LENGTH_ENTRY, ft, { maxTreeTextColour });
+                STR_HEIGHT2DP, ft, { maxTreeTextColour });
         }
 
 #pragma endregion
@@ -1211,7 +1211,7 @@ namespace OpenRCT2::Ui::Windows
             ft.Add<int32_t>(BaseZToMetres(_settings.heightmapLow));
             drawText(
                 rt, windowPos + ScreenCoordsXY{ widgets[WIDX_HEIGHTMAP_LOW].left + 1, widgets[WIDX_HEIGHTMAP_LOW].top + 1 },
-                STR_RIDE_LENGTH_ENTRY, ft, { enabledColour });
+                STR_HEIGHT2DP, ft, { enabledColour });
 
             const auto maxLandColour = isWidgetDisabled(WIDX_HEIGHTMAP_HIGH) ? disabledColour : enabledColour;
 
@@ -1224,7 +1224,7 @@ namespace OpenRCT2::Ui::Windows
             ft.Add<int32_t>(BaseZToMetres(_settings.heightmapHigh));
             drawText(
                 rt, windowPos + ScreenCoordsXY{ widgets[WIDX_HEIGHTMAP_HIGH].left + 1, widgets[WIDX_HEIGHTMAP_HIGH].top + 1 },
-                STR_RIDE_LENGTH_ENTRY, ft, { maxLandColour });
+                STR_HEIGHT2DP, ft, { maxLandColour });
         }
 
 #pragma endregion
@@ -1311,7 +1311,7 @@ namespace OpenRCT2::Ui::Windows
             ft.Add<int32_t>(BaseZToMetres(_settings.waterLevel));
             drawText(
                 rt, windowPos + ScreenCoordsXY{ widgets[WIDX_WATER_LEVEL].left + 1, widgets[WIDX_WATER_LEVEL].top + 1 },
-                STR_RIDE_LENGTH_ENTRY, ft, { colours[1] });
+                STR_HEIGHT2DP, ft, { colours[1] });
         }
 
 #pragma endregion
